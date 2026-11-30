@@ -1,0 +1,5 @@
+model_architecture,accuracy,balanced_accuracy,macro_f1,bulk_recall,rt_recall,str_recall,group_acc_std,worst_group_acc,elapsed_s
+"Regularized Shallow LightGBM (Depth=3, MinChild=30)",0.5717,0.6039,0.5733,0.4919,0.5193,0.8004,0.3121,0.0301,2.52
+"Domain-Regularized LightGBM (Depth=4, MinChild=20)",0.5832,0.6036,0.5818,0.4911,0.5594,0.7603,0.2883,0.0703,4.02
+Quantile-Transformed Ridge Classifier (Alpha=10.0),0.4945,0.6107,0.4865,0.7392,0.1833,0.9097,0.4022,0.0,1.24
+Standard Scaled Ridge Classifier (Alpha=1.0),0.551,0.6607,0.5479,0.7732,0.2592,0.9498,0.4499,0.0,0.3

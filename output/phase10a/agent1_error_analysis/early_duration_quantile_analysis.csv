@@ -1,0 +1,13 @@
+qos_class,early_dur_bracket,total_flows,accuracy
+Bulk Data,Q1_Fastest,446,0.8498
+Bulk Data,Q2_Medium_Fast,181,0.8564
+Bulk Data,Q3_Medium_Slow,319,0.5674
+Bulk Data,Q4_Slowest,231,0.5368
+Real-Time,Q1_Fastest,556,0.4371
+Real-Time,Q2_Medium_Fast,751,0.6778
+Real-Time,Q3_Medium_Slow,417,0.6619
+Real-Time,Q4_Slowest,398,0.2839
+Streaming,Q1_Fastest,47,0.7021
+Streaming,Q2_Medium_Fast,117,0.5812
+Streaming,Q3_Medium_Slow,313,0.885
+Streaming,Q4_Slowest,420,0.8667

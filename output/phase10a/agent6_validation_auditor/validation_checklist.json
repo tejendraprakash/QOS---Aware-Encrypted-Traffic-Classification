@@ -1,0 +1,64 @@
+{
+  "verdict": "PASSED (ZERO LEAKAGE VERIFIED)",
+  "all_gates_passed": true,
+  "gate1_dataset_integrity": {
+    "passed": true,
+    "flow_count": 4196,
+    "expected_flow_count": 4196,
+    "group_count": 29,
+    "expected_group_count": 29,
+    "classes": [
+      "Bulk Data",
+      "Real-Time",
+      "Streaming"
+    ],
+    "expected_classes": [
+      "Bulk Data",
+      "Real-Time",
+      "Streaming"
+    ],
+    "class_distribution": {
+      "Real-Time": 2122,
+      "Bulk Data": 1177,
+      "Streaming": 897
+    },
+    "group_distribution_min_max_mean": [
+      1,
+      890,
+      144.69
+    ]
+  },
+  "gate2_logo_split_purity": {
+    "passed": true,
+    "folds_evaluated": 29,
+    "expected_folds": 29,
+    "zero_group_overlap": true,
+    "overlapping_groups": {},
+    "total_test_samples": 4196,
+    "min_test_fold_size": 1,
+    "max_test_fold_size": 890
+  },
+  "gate3_preprocessing_encapsulation": {
+    "passed": true,
+    "in_fold_scaling_enforced": true,
+    "scaling_leakage_detected": false,
+    "supported_scalers": [
+      "StandardScaler",
+      "RobustScaler",
+      "QuantileTransformer"
+    ]
+  },
+  "gate4_zero_metadata_leakage": {
+    "passed": true,
+    "forbidden_metadata_detected": [],
+    "full_flow_features_detected": [],
+    "nan_or_inf_detected": [],
+    "evaluated_feature_sets_count": 5
+  },
+  "gate5_causal_horizon_verification": {
+    "passed": true,
+    "max_early_horizon": 20,
+    "causal_violations": [],
+    "feature_prefix_compliance": true
+  }
+}

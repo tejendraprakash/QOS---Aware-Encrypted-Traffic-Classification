@@ -1,0 +1,4 @@
+,Pred_Bulk Data,Pred_Real-Time,Pred_Streaming
+True_Bulk Data,990,124,63
+True_Real-Time,448,1105,569
+True_Streaming,35,128,734

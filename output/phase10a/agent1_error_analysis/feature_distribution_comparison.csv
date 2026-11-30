@@ -1,0 +1,13 @@
+feature,median_correct,median_error,mean_correct,mean_error
+early_5_bytes,427.0,448.0,597.8898,588.7707
+early_5_duration,0.1323,0.1591,9.2071,8.3752
+early_5_avg_size,117.3333,158.6,167.8758,170.9105
+early_5_fwd_pkts,2.0,2.0,1.971,2.1343
+early_5_bwd_pkts,1.0,2.0,1.4989,1.5088
+fwd_pkt_ratio,0.5,0.5,0.5268,0.5418
+flow_duration,0.1901,0.4858,56.7266,50.4387
+total_packets,3.0,4.0,2586.1003,3275.9437
+total_bytes,448.0,555.0,2419516.5566,1916670.1221
+bidir_pkt_size_mean,126.0,218.0,239.6587,202.0697
+bidir_iat_mean,0.1015,0.2026,2.2939,2.5346
+protocol,17.0,6.0,12.2517,11.3955

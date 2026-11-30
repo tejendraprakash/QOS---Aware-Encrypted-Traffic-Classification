@@ -1,0 +1,4 @@
+class,precision,recall,f1,support
+Bulk Data,0.6444,0.7128,0.6769,1177
+Real-Time,0.7376,0.5377,0.622,2122
+Streaming,0.5509,0.8272,0.6613,897

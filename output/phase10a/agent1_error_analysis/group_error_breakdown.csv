@@ -1,0 +1,30 @@
+capture_group,application,qos_class,n_flows,n_correct,n_errors,accuracy
+GRP_VPN_HANGOUTS_AUDIO_1,Hangouts Audio,Real-Time,133,6,127,0.0451
+GRP_VOIPBUSTER_1,VoIP Buster,Real-Time,370,24,346,0.0649
+GRP_FB_VIDEO_1,Facebook Video,Streaming,100,15,85,0.15
+GRP_HANGOUTS_AUDIO_1,Hangouts Audio,Real-Time,39,9,30,0.2308
+GRP_FB_AUDIO_1,Facebook Audio,Real-Time,82,21,61,0.2561
+GRP_SCP_1,SCP Download,Bulk Data,3,1,2,0.3333
+GRP_SCP_3,SCP Download,Bulk Data,3,1,2,0.3333
+GRP_HANGOUTS_VIDEO_1,Hangouts Video,Real-Time,67,23,44,0.3433
+GRP_SKYPE_AUDIO_1,Skype Audio,Real-Time,86,31,55,0.3605
+GRP_SCP_5,SCP Download,Bulk Data,2,1,1,0.5
+GRP_SCP_2,SCP Download,Bulk Data,2,1,1,0.5
+GRP_VPN_FB_AUDIO_2,Facebook Audio,Real-Time,363,224,139,0.6171
+GRP_FTPS_DOWN_1,FTPS Download,Bulk Data,871,583,288,0.6693
+GRP_VPN_VOIPBUSTER_1,VoIP Buster,Real-Time,66,46,20,0.697
+GRP_VPN_FTPS_A,FTPS,Bulk Data,70,49,21,0.7
+GRP_VPN_FTPS_B,FTPS,Bulk Data,43,31,12,0.7209
+GRP_VPN_VIMEO_A,Vimeo,Streaming,48,37,11,0.7708
+GRP_YOUTUBE_1,YouTube,Streaming,56,45,11,0.8036
+GRP_SKYPE_VIDEO_1,Skype Video,Real-Time,26,21,5,0.8077
+GRP_VPN_SKYPE_AUDIO_1,Skype Audio,Real-Time,890,736,154,0.827
+GRP_VPN_SPOTIFY_A,Spotify,Streaming,134,111,23,0.8284
+GRP_SPOTIFY_1,Spotify,Streaming,66,60,6,0.9091
+GRP_VIMEO_1,Vimeo,Streaming,84,77,7,0.9167
+GRP_NETFLIX_1,Netflix,Streaming,102,95,7,0.9314
+GRP_FTPS_UP_2,FTPS Upload,Bulk Data,181,170,11,0.9392
+GRP_VPN_YOUTUBE_A,YouTube,Streaming,174,169,5,0.9713
+GRP_SCP_6,SCP Download,Bulk Data,1,1,0,1.0
+GRP_SCP_4,SCP Download,Bulk Data,1,1,0,1.0
+GRP_VPN_NETFLIX_A,Netflix,Streaming,133,133,0,1.0

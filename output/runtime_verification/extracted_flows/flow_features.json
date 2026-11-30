@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "extraction_time": "2026-11-24T17:32:09.877881+00:00",
+    "extraction_time": "2026-11-25T08:56:03.752357+00:00",
     "total_captures": 1,
     "failed_captures": 0,
     "total_packets_parsed": 166,
     "total_flows_extracted": 15,
     "inactivity_timeout_seconds": 60.0,
     "min_packets_threshold": 2,
-    "elapsed_time_seconds": 0.03,
+    "elapsed_time_seconds": 0.01,
     "qos_class_distribution": {
       "Bulk Data": 15
     },

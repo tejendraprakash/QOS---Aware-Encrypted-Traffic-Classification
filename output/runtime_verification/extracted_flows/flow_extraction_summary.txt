@@ -1,7 +1,7 @@
 ================================================================================
          FLOW FORMATION & FEATURE EXTRACTION SUMMARY REPORT
 Project: QoS-Aware Encrypted Network Traffic Classification for Next-Gen Networks
-Generated: 2026-11-24 17:32:09 UTC
+Generated: 2026-11-25 08:56:03 UTC
 ================================================================================
 
 1. EXTRACTION EXECUTION OVERVIEW
@@ -12,7 +12,7 @@ Total Packets Processed    : 166
 Total Bidirectional Flows  : 15
 Inactivity Timeout         : 60.0 seconds
 Min Packets per Flow       : 2
-Total Processing Time      : 0.03 seconds
+Total Processing Time      : 0.01 seconds
 
 2. FLOW DISTRIBUTION BY QoS CLASS
 --------------------------------------------------

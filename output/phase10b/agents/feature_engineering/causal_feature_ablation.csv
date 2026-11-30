@@ -1,0 +1,5 @@
+feature_set,feature_count,accuracy,balanced_accuracy,macro_f1,bulk_recall,rt_recall,str_recall,elapsed_s
+Early-5 Canonical (8 Feats),8,0.6082,0.6344,0.6094,0.6007,0.5523,0.7503,2.69
+Early-10 Canonical Baseline (8 Feats),8,0.6475,0.6824,0.6512,0.6551,0.5693,0.8227,2.89
+Early-10 Enhanced with Burst Deltas (14 Feats),14,0.6428,0.6741,0.646,0.6568,0.5707,0.7949,3.73
+Early-10 Full Causal Suite (18 Feats),18,0.6256,0.6538,0.6279,0.6338,0.5617,0.7659,4.19

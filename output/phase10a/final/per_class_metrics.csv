@@ -1,0 +1,4 @@
+class,precision,recall,f1_score,support
+Bulk Data,0.6721,0.8411,0.7472,1177
+Real-Time,0.8143,0.5207,0.6352,2122
+Streaming,0.5373,0.8183,0.6487,897

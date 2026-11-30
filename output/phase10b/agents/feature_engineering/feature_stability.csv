@@ -1,0 +1,19 @@
+feature_name,mean_f_score,std_f_score,selection_frequency_29folds,is_causal
+early_10_fwd_pkts,502.7,47.92,29/29 (100.0%),True
+delta_5_10_fwd_ratio,480.94,46.74,29/29 (100.0%),True
+is_udp,446.09,42.03,29/29 (100.0%),True
+early_10_bwd_pkts,396.9,40.13,29/29 (100.0%),True
+early_10_duration,286.09,34.29,29/29 (100.0%),True
+early_10_complete,277.81,31.74,29/29 (100.0%),True
+delta_5_10_duration,228.07,28.34,29/29 (100.0%),True
+early_10_bytes,220.78,27.24,29/29 (100.0%),True
+delta_5_10_avg_size,147.55,21.66,29/29 (100.0%),True
+delta_5_10_bytes,140.07,21.41,29/29 (100.0%),True
+early_10_pkt_rate,131.54,28.74,29/29 (100.0%),True
+early_10_avg_size,111.47,18.22,29/29 (100.0%),True
+early_10_bytes_per_fwd,92.99,15.16,28/29 (96.6%),True
+early_10_bwd_fwd_diff,87.89,16.03,29/29 (100.0%),True
+early_10_fwd_ratio,61.83,10.77,1/29 (3.4%),True
+delta_5_10_byte_rate,38.63,5.58,0/29 (0.0%),True
+accel_5_10_rate,5.33,4.26,0/29 (0.0%),True
+early_10_is_bidir,3.56,0.74,0/29 (0.0%),True

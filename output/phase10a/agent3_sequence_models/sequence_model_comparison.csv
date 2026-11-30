@@ -1,0 +1,4 @@
+model_name,accuracy,balanced_accuracy,macro_f1,bulk_recall,rt_recall,str_recall,elapsed_s
+Sequence MLP (Flattened Slices),0.5181,0.5296,0.5042,0.3093,0.5405,0.7391,60.39
+1D CNN (Temporal Convolutions),0.4838,0.4854,0.4677,0.2821,0.5264,0.6477,88.27
+Small GRU (Recurrent Transitions),0.4614,0.4808,0.4454,0.2421,0.4689,0.7313,104.8

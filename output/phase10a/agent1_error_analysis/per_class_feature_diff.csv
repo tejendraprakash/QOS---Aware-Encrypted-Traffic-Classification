@@ -1,0 +1,16 @@
+class,feature,median_correct,median_error
+Bulk Data,early_5_bytes,448.0,448.0
+Bulk Data,early_5_duration,0.0628,0.2967
+Bulk Data,early_5_avg_size,222.0,223.3333
+Bulk Data,early_5_fwd_pkts,1.0,1.0
+Bulk Data,early_5_bwd_pkts,1.0,1.0
+Real-Time,early_5_bytes,220.0,448.0
+Real-Time,early_5_duration,0.1072,0.0796
+Real-Time,early_5_avg_size,100.0,158.6
+Real-Time,early_5_fwd_pkts,1.0,3.0
+Real-Time,early_5_bwd_pkts,1.0,2.0
+Streaming,early_5_bytes,479.0,320.0
+Streaming,early_5_duration,0.4441,0.2121
+Streaming,early_5_avg_size,95.8,64.0
+Streaming,early_5_fwd_pkts,3.0,3.0
+Streaming,early_5_bwd_pkts,2.0,1.0

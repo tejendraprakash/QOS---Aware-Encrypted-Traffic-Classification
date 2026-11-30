@@ -1,0 +1,30 @@
+{
+  "model_name": "Fixed Early-10 (All Flows at Packet 10)",
+  "evaluation_protocol": "True Nested LOGO (Strict Inner Fold Optimization)",
+  "accuracy_nested": 0.6742,
+  "balanced_accuracy_nested": 0.7267,
+  "macro_f1_nested": 0.677,
+  "per_class_recall": {
+    "Bulk Data": 0.8411,
+    "Real-Time": 0.5207,
+    "Streaming": 0.8183
+  },
+  "features": [
+    "early_10_complete",
+    "early_10_duration",
+    "early_10_bytes",
+    "early_10_fwd_pkts",
+    "early_10_bwd_pkts",
+    "early_10_avg_size",
+    "is_udp",
+    "early_10_fwd_ratio",
+    "delta_5_10_bytes",
+    "delta_5_10_duration",
+    "delta_5_10_avg_size",
+    "delta_5_10_byte_rate",
+    "delta_5_10_fwd_ratio",
+    "accel_5_10_rate"
+  ],
+  "weight_selection_scheme": "Strict Inner LOGO Grid Selection",
+  "sample_weighting": "group_balanced_weights"
+}

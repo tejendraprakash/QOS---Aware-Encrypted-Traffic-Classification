@@ -42,3 +42,6 @@ Thumbs.db
 # IDE & Editor files
 .vscode/
 .idea/
+
+# Intermediate NumPy binaries
+*.npy

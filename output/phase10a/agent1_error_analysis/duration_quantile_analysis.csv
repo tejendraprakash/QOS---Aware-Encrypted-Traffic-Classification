@@ -1,0 +1,13 @@
+qos_class,duration_bracket,total_flows,accuracy
+Bulk Data,Q1_Shortest,490,0.9061
+Bulk Data,Q2_Medium_Short,251,0.741
+Bulk Data,Q3_Medium_Long,319,0.4765
+Bulk Data,Q4_Longest,117,0.4872
+Real-Time,Q1_Shortest,517,0.4894
+Real-Time,Q2_Medium_Short,760,0.7763
+Real-Time,Q3_Medium_Long,455,0.4681
+Real-Time,Q4_Longest,390,0.2179
+Streaming,Q1_Shortest,42,0.0476
+Streaming,Q2_Medium_Short,38,0.6053
+Streaming,Q3_Medium_Long,275,0.7818
+Streaming,Q4_Longest,542,0.9262

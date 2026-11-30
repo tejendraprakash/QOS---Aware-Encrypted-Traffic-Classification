@@ -1,0 +1,7 @@
+application,flows,accuracy,pred_bulk,pred_streaming
+Hangouts Audio,172,0.0872,4,153
+VoIP Buster,436,0.1606,315,51
+Hangouts Video,67,0.3433,20,24
+Facebook Audio,445,0.5506,0,200
+Skype Audio,976,0.7859,103,106
+Skype Video,26,0.8077,0,5
