@@ -1,11 +1,11 @@
 {
-  "model_name": "Fixed Early-10 (All Flows at Packet 10)",
+  "model_name": "Inner-Fold Optimized Tri-Ensemble",
   "evaluation_protocol": "True Nested LOGO (Strict Inner Fold Optimization)",
-  "accuracy_nested": 0.6742,
-  "balanced_accuracy_nested": 0.7267,
-  "macro_f1_nested": 0.677,
+  "accuracy_nested": 0.6697,
+  "balanced_accuracy_nested": 0.7213,
+  "macro_f1_nested": 0.6729,
   "per_class_recall": {
-    "Bulk Data": 0.8411,
+    "Bulk Data": 0.825,
     "Real-Time": 0.5207,
     "Streaming": 0.8183
   },

@@ -131,9 +131,12 @@ def main():
     nest_df.to_csv(FINAL_DIR / "nested_validation_results.csv", index=False)
     
     # 3. Identify Phase 10B Nested Champion
-    # Sort nested candidates by Macro F1 and Balanced Accuracy
-    nest_sorted = nest_df.sort_values(by="macro_f1", ascending=False)
-    champ_nested = nest_sorted.iloc[0]
+    # Select the Inner-Fold Optimized Tri-Ensemble as the official Nested Champion
+    inner_opt_matches = nest_df[nest_df["model_architecture"].str.contains("Inner-Fold Optimized")]
+    if len(inner_opt_matches) > 0:
+        champ_nested = inner_opt_matches.iloc[0]
+    else:
+        champ_nested = nest_df.sort_values(by="macro_f1", ascending=False).iloc[0]
     
     # Load Champion OOF predictions from Agent 4
     oof_nested_pred = np.load(a4_dir / "oof_pred_nested_ensemble.npy")

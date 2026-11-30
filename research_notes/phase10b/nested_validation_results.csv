@@ -1,5 +1,6 @@
 model_architecture,horizon,weight_selection_scheme,accuracy,balanced_accuracy,macro_f1,bulk_recall,rt_recall,str_recall,evaluation_protocol
 Fixed Early-5 (All Flows at Packet 5),Adaptive (5.0 pkts),Fold-Local Confidence Threshold,0.633,0.6971,0.636,0.7672,0.4614,0.8629,Nested LOGO (Fold-Local Threshold)
 Fixed Early-10 (All Flows at Packet 10),Adaptive (10.0 pkts),Fold-Local Confidence Threshold,0.6742,0.7267,0.677,0.8411,0.5207,0.8183,Nested LOGO (Fold-Local Threshold)
-Adaptive Early-5 / Early-10 Cascading (Fold-Local Threshold),Adaptive (9.96 pkts),Fold-Local Confidence Threshold,0.6711,0.723,0.6743,0.8301,0.5207,0.8183,Nested LOGO (Fold-Local Threshold)
-Inner-Fold Optimized Tri-Ensemble,Early-10,Strict Inner LOGO Grid Selection,0.5848,0.6003,0.5793,0.4299,0.5862,0.7848,Nested LOGO (Strict Inner Optimization)
+Adaptive Early-5 / Early-10 Cascading (Fold-Local Max-F1 Threshold),Adaptive (9.81 pkts),Fold-Local Confidence Threshold,0.6649,0.7157,0.6676,0.808,0.5207,0.8183,Nested LOGO (Fold-Local Threshold)
+Adaptive Early-5 / Early-10 Cascading (Fold-Local Latency-Optimized),Adaptive (9.72 pkts),Fold-Local Confidence Threshold,0.654,0.7024,0.6557,0.7689,0.5212,0.8172,Nested LOGO (Fold-Local Threshold)
+Inner-Fold Optimized Tri-Ensemble,Early-10,Strict Inner LOGO Grid Selection,0.6697,0.7213,0.6729,0.825,0.5207,0.8183,Nested LOGO (Strict Inner Optimization)
