@@ -1,0 +1,30 @@
+{
+  "model_name": "Optimal Tri-Ensemble (50% SVM, 35% LightGBM, 15% XGBoost)",
+  "family": "Ensemble (Weighted Voting)",
+  "macro_f1": 0.6534,
+  "balanced_accuracy": 0.6926,
+  "accuracy": 0.6487,
+  "feature_set": "Champion 8 Features",
+  "features": [
+    "early_5_complete",
+    "early_5_duration",
+    "early_5_bytes",
+    "early_5_fwd_pkts",
+    "early_5_bwd_pkts",
+    "early_5_avg_size",
+    "is_udp",
+    "early_5_fwd_ratio"
+  ],
+  "hyperparameters": {
+    "C": 50.0,
+    "kernel": "rbf",
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": "StandardScaler",
+    "weights": {
+      "SVM": 0.5,
+      "LightGBM": 0.35,
+      "XGBoost": 0.15
+    }
+  }
+}

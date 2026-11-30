@@ -1,0 +1,394 @@
+[
+  {
+    "name": "Architecture A: Stage 1 (Bulk vs Non-Bulk) -> Stage 2 (RT vs Streaming)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_a",
+    "stage1_isolated": 0,
+    "stage2_classes": [
+      1,
+      2
+    ],
+    "C": 50.0,
+    "features": "Champion 8",
+    "macro_f1": 0.5319,
+    "balanced_acc": 0.5656,
+    "overall_acc": 0.5391,
+    "per_class_f1": [
+      0.5396,
+      0.572,
+      0.4841
+    ],
+    "per_class_rec": [
+      0.723,
+      0.4387,
+      0.5351
+    ],
+    "per_class_prec": [
+      0.4305,
+      0.8217,
+      0.442
+    ],
+    "confusion_matrix": [
+      [
+        0.7230246389124894,
+        0.09260832625318606,
+        0.18436703483432457
+      ],
+      [
+        0.37794533459000945,
+        0.43873704052780393,
+        0.18331762488218661
+      ],
+      [
+        0.3612040133779264,
+        0.10367892976588629,
+        0.5351170568561873
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_a.npy",
+    "runtime_sec": 43.69
+  },
+  {
+    "name": "Architecture B: Stage 1 (Real-Time vs Non-RT) -> Stage 2 (Streaming vs Bulk)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_b",
+    "stage1_isolated": 1,
+    "stage2_classes": [
+      0,
+      2
+    ],
+    "C": 50.0,
+    "features": "Champion 8",
+    "macro_f1": 0.4522,
+    "balanced_acc": 0.4986,
+    "overall_acc": 0.4998,
+    "per_class_f1": [
+      0.1482,
+      0.5621,
+      0.6464
+    ],
+    "per_class_rec": [
+      0.1079,
+      0.5919,
+      0.796
+    ],
+    "per_class_prec": [
+      0.2365,
+      0.5352,
+      0.5442
+    ],
+    "confusion_matrix": [
+      [
+        0.10790144435004248,
+        0.7884451996601529,
+        0.10365335598980459
+      ],
+      [
+        0.18378887841658811,
+        0.5918944392082941,
+        0.22431668237511782
+      ],
+      [
+        0.022296544035674472,
+        0.18171683389074694,
+        0.7959866220735786
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_b.npy",
+    "runtime_sec": 36.55
+  },
+  {
+    "name": "Architecture C: Stage 1 (Streaming vs Non-Streaming) -> Stage 2 (Real-Time vs Bulk)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_c",
+    "stage1_isolated": 2,
+    "stage2_classes": [
+      0,
+      1
+    ],
+    "C": 50.0,
+    "features": "Champion 8",
+    "macro_f1": 0.599,
+    "balanced_acc": 0.6537,
+    "overall_acc": 0.5963,
+    "per_class_f1": [
+      0.6411,
+      0.5842,
+      0.5715
+    ],
+    "per_class_rec": [
+      0.6474,
+      0.4585,
+      0.8551
+    ],
+    "per_class_prec": [
+      0.635,
+      0.8048,
+      0.4292
+    ],
+    "confusion_matrix": [
+      [
+        0.6474086661002549,
+        0.10790144435004248,
+        0.24468988954970264
+      ],
+      [
+        0.19651272384542884,
+        0.45852968897266727,
+        0.3449575871819039
+      ],
+      [
+        0.023411371237458192,
+        0.12151616499442586,
+        0.855072463768116
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_c.npy",
+    "runtime_sec": 24.9
+  },
+  {
+    "name": "Architecture A (C=20, Champion 8)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_a_c20",
+    "stage1_isolated": 0,
+    "stage2_classes": [
+      1,
+      2
+    ],
+    "C": 20.0,
+    "features": "Champion 8",
+    "macro_f1": 0.5224,
+    "balanced_acc": 0.5579,
+    "overall_acc": 0.5269,
+    "per_class_f1": [
+      0.5256,
+      0.5508,
+      0.4908
+    ],
+    "per_class_rec": [
+      0.7077,
+      0.4175,
+      0.5485
+    ],
+    "per_class_prec": [
+      0.418,
+      0.8091,
+      0.444
+    ],
+    "confusion_matrix": [
+      [
+        0.707731520815633,
+        0.10025488530161428,
+        0.19201359388275277
+      ],
+      [
+        0.3986804901036758,
+        0.4175306314797361,
+        0.18378887841658811
+      ],
+      [
+        0.3500557413600892,
+        0.10144927536231885,
+        0.5484949832775919
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_a_c20.npy",
+    "runtime_sec": 26.39
+  },
+  {
+    "name": "Architecture A (C=100, Champion 8)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_a_c100",
+    "stage1_isolated": 0,
+    "stage2_classes": [
+      1,
+      2
+    ],
+    "C": 100.0,
+    "features": "Champion 8",
+    "macro_f1": 0.5557,
+    "balanced_acc": 0.5811,
+    "overall_acc": 0.5636,
+    "per_class_f1": [
+      0.5373,
+      0.6153,
+      0.5145
+    ],
+    "per_class_rec": [
+      0.7213,
+      0.4892,
+      0.5329
+    ],
+    "per_class_prec": [
+      0.4281,
+      0.8291,
+      0.4974
+    ],
+    "confusion_matrix": [
+      [
+        0.7213254035683943,
+        0.10110450297366186,
+        0.17757009345794392
+      ],
+      [
+        0.3817153628652215,
+        0.4891611687087653,
+        0.1291234684260132
+      ],
+      [
+        0.3612040133779264,
+        0.10590858416945373,
+        0.5328874024526199
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_a_c100.npy",
+    "runtime_sec": 27.57
+  },
+  {
+    "name": "Architecture A (C=50, Causal 9)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_a_causal9",
+    "stage1_isolated": 0,
+    "stage2_classes": [
+      1,
+      2
+    ],
+    "C": 50.0,
+    "features": "Causal 9",
+    "macro_f1": 0.4271,
+    "balanced_acc": 0.4905,
+    "overall_acc": 0.4256,
+    "per_class_f1": [
+      0.4671,
+      0.3297,
+      0.4844
+    ],
+    "per_class_rec": [
+      0.7179,
+      0.2163,
+      0.5373
+    ],
+    "per_class_prec": [
+      0.3462,
+      0.6934,
+      0.441
+    ],
+    "confusion_matrix": [
+      [
+        0.7179269328802039,
+        0.09430756159728122,
+        0.18776550552251486
+      ],
+      [
+        0.5999057492931197,
+        0.21630537229029217,
+        0.18378887841658811
+      ],
+      [
+        0.3600891861761427,
+        0.10256410256410256,
+        0.5373467112597548
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_a_causal9.npy",
+    "runtime_sec": 30.73
+  },
+  {
+    "name": "Architecture B (C=50, Causal 9)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_b_causal9",
+    "stage1_isolated": 1,
+    "stage2_classes": [
+      0,
+      2
+    ],
+    "C": 50.0,
+    "features": "Causal 9",
+    "macro_f1": 0.4499,
+    "balanced_acc": 0.4939,
+    "overall_acc": 0.495,
+    "per_class_f1": [
+      0.158,
+      0.5569,
+      0.635
+    ],
+    "per_class_rec": [
+      0.1164,
+      0.5839,
+      0.7815
+    ],
+    "per_class_prec": [
+      0.246,
+      0.5322,
+      0.5347
+    ],
+    "confusion_matrix": [
+      [
+        0.11639762107051826,
+        0.7748513169073916,
+        0.10875106202209006
+      ],
+      [
+        0.18897266729500473,
+        0.5838831291234684,
+        0.22714420358152687
+      ],
+      [
+        0.021181716833890748,
+        0.19732441471571907,
+        0.7814938684503902
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_b_causal9.npy",
+    "runtime_sec": 27.89
+  },
+  {
+    "name": "Architecture C (C=50, Causal 9)",
+    "family": "Hierarchical",
+    "arch_slug": "hierarchical_arch_c_causal9",
+    "stage1_isolated": 2,
+    "stage2_classes": [
+      0,
+      1
+    ],
+    "C": 50.0,
+    "features": "Causal 9",
+    "macro_f1": 0.6011,
+    "balanced_acc": 0.6551,
+    "overall_acc": 0.5984,
+    "per_class_f1": [
+      0.6442,
+      0.5878,
+      0.5712
+    ],
+    "per_class_rec": [
+      0.6491,
+      0.4623,
+      0.854
+    ],
+    "per_class_prec": [
+      0.6393,
+      0.8067,
+      0.4291
+    ],
+    "confusion_matrix": [
+      [
+        0.64910790144435,
+        0.10620220900594732,
+        0.24468988954970264
+      ],
+      [
+        0.19321394910461828,
+        0.4622997172478794,
+        0.34448633364750236
+      ],
+      [
+        0.023411371237458192,
+        0.12263099219620958,
+        0.8539576365663322
+      ]
+    ],
+    "oof_pred_file": "oof_pred_hierarchical_arch_c_causal9.npy",
+    "runtime_sec": 33.47
+  }
+]

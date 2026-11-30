@@ -1,0 +1,12 @@
+Model,Family,Features,Macro_F1,Balanced_Accuracy,Accuracy,Bulk_Data_Recall,Real_Time_Recall,Streaming_Recall,Runtime_Sec
+"LightGBM Deeper (Depth 7, Leaves 35, Bulk 1.15x)",LightGBM,Champion 8,0.5995,0.6144,0.6013,0.5497,0.5844,0.709,89.43
+"LightGBM Tuned (Depth 5, Leaves 20, Bulk 1.15x)",LightGBM,Champion 8,0.589,0.6049,0.5894,0.5573,0.5627,0.6945,82.97
+"LightGBM Causal 9-Feature (Depth 5, Leaves 20)",LightGBM,Causal 9,0.589,0.6049,0.5894,0.5573,0.5627,0.6945,23.08
+"HistGBDT Regularized (iter 150, depth 4, l2=2.0, Bulk 1.15x)",HistGBDT,Champion 8,0.5872,0.6016,0.5903,0.5098,0.5839,0.7113,70.56
+"CatBoost Default (Depth 6, Iter 500, Bulk 1.15x)",CatBoost,Champion 8,0.5867,0.5992,0.5889,0.497,0.5872,0.7135,96.72
+"HistGBDT Baseline (max_iter 100, Bulk 1.15x)",HistGBDT,Champion 8,0.5802,0.5883,0.586,0.4664,0.6084,0.6901,177.25
+"CatBoost Regularized (Depth 5, Iter 350, l2=5.0, Bulk 1.15x)",CatBoost,Champion 8,0.568,0.5886,0.5663,0.4707,0.5391,0.7559,48.83
+"XGBoost CFG-D Optimal (Depth 5, lr 0.08, Bulk 1.15x)",XGBoost,Champion 8,0.567,0.5891,0.5651,0.5242,0.5217,0.7213,17.25
+"XGBoost Subsampled (Depth 4, subsample 0.8, Bulk 1.15x)",XGBoost,Champion 8,0.5661,0.5894,0.5648,0.5115,0.5231,0.7336,18.66
+"Random Forest (200 trees, depth 10, balanced)",RandomForest,Champion 8,0.5528,0.5717,0.556,0.4401,0.5481,0.7269,27.49
+"Extra Trees (200 trees, depth 10, balanced)",ExtraTrees,Champion 8,0.472,0.5332,0.4909,0.2574,0.4515,0.8907,16.5

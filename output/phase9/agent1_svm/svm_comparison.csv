@@ -1,0 +1,21 @@
+Model,Family,C,Gamma,Scaler,Macro_F1,Balanced_Accuracy,Accuracy,Bulk_Data_Recall,Real_Time_Recall,Streaming_Recall,Runtime_Sec
+"RBF SVM (C=100.0, gamma=auto, balanced, StandardScaler)",SVM,100.0,auto,StandardScaler,0.6391,0.6863,0.6385,0.6941,0.5207,0.8439,32.8
+"RBF SVM (C=100.0, gamma=scale, balanced, StandardScaler)",SVM,100.0,scale,StandardScaler,0.6388,0.686,0.6382,0.6933,0.5207,0.8439,34.57
+"RBF SVM (C=50.0, gamma=scale, balanced, StandardScaler)",SVM,50.0,scale,StandardScaler,0.6383,0.687,0.6375,0.7035,0.5137,0.8439,28.38
+"RBF SVM (C=50.0, gamma=auto, balanced, StandardScaler)",SVM,50.0,auto,StandardScaler,0.6383,0.687,0.6375,0.7035,0.5137,0.8439,26.25
+"RBF SVM (C=100.0, gamma=0.1, balanced, StandardScaler)",SVM,100.0,0.1,StandardScaler,0.6379,0.6869,0.637,0.706,0.5118,0.8428,29.4
+"RBF SVM (C=75.0, gamma=scale, balanced, StandardScaler)",SVM,75.0,scale,StandardScaler,0.6371,0.6854,0.6363,0.6975,0.5146,0.8439,31.04
+"RBF SVM (C=50.0, Causal 9-Feature, StandardScaler)",SVM,50.0,scale,StandardScaler,0.6349,0.6846,0.6337,0.7009,0.5066,0.8462,30.92
+"RBF SVM (C=100.0, gamma=0.2, balanced, StandardScaler)",SVM,100.0,0.2,StandardScaler,0.6243,0.6752,0.623,0.6941,0.492,0.8395,29.49
+"RBF SVM (C=50.0, gamma=0.2, balanced, StandardScaler)",SVM,50.0,0.2,StandardScaler,0.6242,0.6749,0.622,0.6967,0.4887,0.8395,36.51
+"RBF SVM (C=150.0, gamma=scale, balanced, StandardScaler)",SVM,150.0,scale,StandardScaler,0.6217,0.6728,0.6201,0.6933,0.4877,0.8372,34.39
+"RBF SVM (C=50.0, gamma=0.1, balanced, StandardScaler)",SVM,50.0,0.1,StandardScaler,0.6208,0.675,0.6177,0.706,0.4717,0.8473,44.67
+"RBF SVM (C=200.0, gamma=scale, balanced, StandardScaler)",SVM,200.0,scale,StandardScaler,0.6204,0.6712,0.618,0.6924,0.484,0.8372,37.79
+"RBF SVM (C=20.0, gamma=scale, balanced, StandardScaler)",SVM,20.0,scale,StandardScaler,0.6191,0.6737,0.6161,0.7035,0.4694,0.8484,32.26
+"RBF SVM (C=10.0, gamma=scale, balanced, StandardScaler)",SVM,10.0,scale,StandardScaler,0.6188,0.6736,0.6158,0.7018,0.4694,0.8495,31.28
+"RBF SVM (C=50.0, gamma=0.5, balanced, StandardScaler)",SVM,50.0,0.5,StandardScaler,0.6088,0.6588,0.6075,0.6856,0.4769,0.8138,23.21
+"Linear SVM (C=10.0, balanced, LinearSVC)",SVM (linear),10.0,scale,StandardScaler,0.408,0.476,0.4547,0.0909,0.491,0.8462,0.84
+"Linear SVM (C=50.0, balanced, LinearSVC)",SVM (linear),50.0,scale,StandardScaler,0.4079,0.4759,0.4545,0.0909,0.4906,0.8462,0.72
+"RBF SVM (C=100.0, RobustScaler)",SVM,100.0,scale,RobustScaler,0.3945,0.4628,0.4192,0.1436,0.3864,0.8584,40.43
+"Poly SVM (degree=2, C=50.0, balanced)",SVM (poly),50.0,scale,StandardScaler,0.3943,0.5163,0.4035,0.6763,0.0933,0.7793,19.61
+"RBF SVM (C=50.0, RobustScaler)",SVM,50.0,scale,RobustScaler,0.3726,0.4444,0.3861,0.1563,0.3106,0.8662,39.75
